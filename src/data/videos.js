@@ -2556,6 +2556,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'why-german-universities-are-so-hard-most-aren-t-ready',
+    videoId: '_3L8F47lDJw',
+    title: 'Why German Universities Are So Hard (Most Aren\'t Ready)',
+    type: 'long',
+    date: '2026-11-30',
+    category: 'General',
+    description: [
+      'Why are German universities so hard for international students? One exam worth 100% of your grade, three attempts and you\'re out, and dropout numbers the brochures never mention.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'rereading-doesn-t-work-do-this-instead',
+    videoId: '0oZfU2Ne_L8',
+    title: 'Rereading Doesn\'t Work. Do This Instead',
+    type: 'short',
+    date: '2026-11-29',
+    category: 'General',
+    description: [
+      'Rereading feels productive — but your brain stores pictures and words in two separate channels. Sketch it, label it in your own words, explain it out loud.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

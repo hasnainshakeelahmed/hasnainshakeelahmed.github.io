@@ -2582,6 +2582,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'should-you-study-in-the-uk-in-2027-brutal-reality',
+    videoId: 'VQMHaXL0naw',
+    title: 'Should You Study in the UK in 2027? (Brutal Reality)',
+    type: 'long',
+    date: '2026-12-02',
+    category: 'Study Skills',
+    description: [
+      'Should you study in the UK in 2027? The Graduate Route is now 18 months, not 2 years — and the real first-year bill is over £23,000.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'unicef-will-pay-you-to-intern-at-the-un',
+    videoId: 'vxL7zRnesTk',
+    title: 'UNICEF Will Pay You to Intern at the UN',
+    type: 'short',
+    date: '2026-12-01',
+    category: 'General',
+    description: [
+      'UNICEF\'s paid internship programme is open all year: 6–26 weeks in offices worldwide, with a monthly stipend for every intern. Students and recent graduates can apply — check the official vacancies page and apply before your chosen vacancy closes.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

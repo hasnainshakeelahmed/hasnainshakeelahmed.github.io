@@ -2608,6 +2608,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'hec-will-pay-for-your-semester-abroad-160-seats-2027',
+    videoId: 'l3Jsrp9kHYY',
+    title: 'HEC Will Pay for Your Semester Abroad (160 Seats, 2027)',
+    type: 'long',
+    date: '2026-12-03',
+    category: 'General',
+    description: [
+      'HEC will pay for a semester of your degree abroad — 160 seats, a $700 monthly stipend on the global track, and return airfare. This is the first batch of HEC\'s Undergraduate Semester Exchange Programme under the Allama Muhammad Iqbal Scholarships, and the deadline is 31 December 2026.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'career-radar-full-demo-ai-blueprint-resume-builder-jobs',
+    videoId: 'N6XeoCqBYec',
+    title: 'Career Radar Full Demo: AI Blueprint, Resume Builder & Jobs',
+    type: 'long',
+    date: '2026-12-02',
+    category: 'Career Guidance',
+    description: [
+      'Take the full tour of Career Radar — the free career platform for students. Sign in and get your AI Blueprint with a phased roadmap, skill gaps, proof-of-work projects, a weekly routine and jobs and courses matched to you, your Career Score, a Resume Builder with PDF export, a Resume and LinkedIn Audit with copy-paste fixes, the Radar AI assistant in English and Urdu, verified jobs and scholarships, free courses, a community of students, and certificates anyone can verify online.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

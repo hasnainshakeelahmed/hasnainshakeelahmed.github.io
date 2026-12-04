@@ -2634,6 +2634,45 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'ai-won-t-take-your-job-but-this-will-7-skills-for-2027',
+    videoId: 'lLbfBMY5JlA',
+    title: 'AI Won\'t Take Your Job — But This Will: 7 Skills for 2027',
+    type: 'long',
+    date: '2026-12-04',
+    category: 'Careers',
+    description: [
+      'AI won\'t take your job — but the skills gap will. These are the 7 skills for 2027 that employers are actually hiring for, backed by the World Economic Forum, PwC, LinkedIn and Microsoft\'s latest data.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'hec-semester-exchange-your-questions-answered',
+    videoId: 'zLGLYksKpCI',
+    title: 'HEC Semester Exchange: Your Questions Answered',
+    type: 'long',
+    date: '2026-12-04',
+    category: 'General',
+    description: [
+      'Your HEC semester exchange questions, answered one by one — with your comments on screen. The NOC, the acceptance letter, the annual system, spring deadlines, 7th semester eligibility, and global vs Central Asia tracks.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'your-student-email-unlocks-80-free-tools',
+    videoId: 'Vo2luO8hHGc',
+    title: 'Your Student Email Unlocks 80+ Free Tools',
+    type: 'short',
+    date: '2026-12-03',
+    category: 'Study Skills',
+    description: [
+      'Your student email unlocks the GitHub Student Developer Pack — free Copilot, GitHub Pro, a free domain, 00 Azure credit and 80+ premium tools. Verify with your student ID and claim them.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

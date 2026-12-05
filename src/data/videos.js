@@ -2673,6 +2673,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'study-in-pakistan-on-a-scholarship-hec-110-seats',
+    videoId: 'QlB8bKve1rg',
+    title: 'Study in Pakistan on a Scholarship (HEC, 110 Seats)',
+    type: 'short',
+    date: '2026-12-05',
+    category: 'Scholarships',
+    description: [
+      'Study in Pakistan on a fully funded HEC scholarship. The Undergraduate Semester Exchange Programme under the Allama Muhammad Iqbal Scholarships offers 110 seats for international students — 50 global and 60 Central Asian — with enrollment fee, monthly stipend and living allowance, and return airfare covered.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'how-to-find-a-foreign-university-for-hec-exchange-2027',
+    videoId: 'pfzkByDWqH4',
+    title: 'How to Find a Foreign University for HEC Exchange (2027)',
+    type: 'long',
+    date: '2026-12-04',
+    category: 'General',
+    description: [
+      'How to find a foreign university for HEC\'s Semester Exchange Programme — and get the acceptance letter before the 31 December 2026 deadline. HEC has no partner list, so any accredited university works.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

@@ -2699,6 +2699,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'never-take-a-5-freelance-job-price-it-like-this',
+    videoId: 'jUQ9QI0eLr0',
+    title: 'Never Take a $5 Freelance Job — Price It Like This',
+    type: 'short',
+    date: '2026-12-05',
+    category: 'Careers',
+    description: [
+      'First freelance gig? Charge $25–50 flat for the whole project — never $5, never by the hour.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

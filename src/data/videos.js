@@ -2712,6 +2712,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'how-do-uopeople-proctored-exams-work-2027',
+    videoId: '6mytanBCkhY',
+    title: 'How Do UoPeople Proctored Exams Work? (2027)',
+    type: 'long',
+    date: '2026-12-07',
+    category: 'UoPeople',
+    description: [
+      'How do proctored exams work at University of the People? Your final can erase your whole term — skip the proctored exam and the catalog records zero for the course.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'how-to-get-an-acceptance-letter-for-hec-exchange',
+    videoId: 'pGH7pLeTwmA',
+    title: 'How to Get an Acceptance Letter for HEC Exchange',
+    type: 'long',
+    date: '2026-12-07',
+    category: 'General',
+    description: [
+      'How to get the acceptance letter for HEC\'s Semester Exchange Programme — the one document that decides your whole application. HEC will not open your file without it, and the letter must be in your hands before 31 December 2026.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

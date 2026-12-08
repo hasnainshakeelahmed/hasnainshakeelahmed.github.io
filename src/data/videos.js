@@ -2738,6 +2738,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'hec-will-pay-you-700-month-to-study-abroad',
+    videoId: 'OXKMSJs41Ls',
+    title: 'HEC Will Pay You $700/Month to Study Abroad',
+    type: 'short',
+    date: '2026-12-07',
+    category: 'Study Skills',
+    description: [
+      'HEC Semester Exchange 2027: 160 seats for Pakistani students to study one semester abroad, with a $700 monthly stipend. Apply before 31 December 2026.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

@@ -2751,6 +2751,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'how-to-use-claude-10-tips-that-save-hours',
+    videoId: 'Eug7TQjKuRg',
+    title: 'How to Use Claude: 10 Tips That Save Hours',
+    type: 'long',
+    date: '2026-12-09',
+    category: 'General',
+    description: [
+      'How to Use Claude: 10 tips that take you from typing questions into a chat window to having a personal assistant that handles the boring work — memory setup, picking the right model, Skills, Projects, Gmail and Calendar, Claude in Chrome, Cowork, Claude Code and Claude Design. Every feature checked against Anthropic\'s own documentation, December 2026.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'what-is-an-ai-engineer-in-2027-jobs-up-376',
+    videoId: '8tHuCepoY48',
+    title: 'What Is an AI Engineer in 2027? Jobs Up 376%',
+    type: 'long',
+    date: '2026-12-09',
+    category: 'Careers',
+    description: [
+      'What is an AI engineer in 2027? Job postings for the role rose 376% in two years — and the work is mostly building with AI models, not training them.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

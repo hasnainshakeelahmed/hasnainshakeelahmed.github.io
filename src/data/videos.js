@@ -2777,6 +2777,45 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'techleaders-2027-7-weeks-in-the-usa-fully-funded',
+    videoId: '_rZqFm1_ibc',
+    title: 'TechLeaders 2027: 7 Weeks in the USA, Fully Funded',
+    type: 'long',
+    date: '2026-12-10',
+    category: 'General',
+    description: [
+      'TechLeaders will pay for seven weeks in the United States — flights, visa and living costs covered — for tech professionals aged 25 to 40. This video breaks down the brand-new US State Department exchange: the five sectors it covers, the full eligibility checklist, who cannot apply, what "fully funded" actually includes, and how to apply before the 2 February 2027 deadline.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'your-linkedin-photo-is-costing-you-jobs',
+    videoId: 'JLyMrXUoP7g',
+    title: 'Your LinkedIn Photo Is Costing You Jobs',
+    type: 'short',
+    date: '2026-12-09',
+    category: 'Careers',
+    description: [
+      'Your LinkedIn profile photo is the first thing recruiters see. Four quick fixes turn a weak photo into one that gets you noticed.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'hec-exchange-host-universities-1-clear-winner',
+    videoId: 'cClDZQm2H9g',
+    title: 'HEC Exchange Host Universities: 1 Clear Winner',
+    type: 'long',
+    date: '2026-12-09',
+    category: 'General',
+    description: [
+      'HEC will fund your semester abroad — but only with an acceptance letter in hand by 31 Dec 2026, and HEC publishes no list of host universities. This video checks eight names one by one: the one clear winner is Gebze Technical University in Türkiye, which explicitly invites Pakistani students and issues the acceptance letter — plus the two worth one email, the three to cross off, a warning about Saitama University and the UET Lahore agreement, and the two real universities closed for this cycle.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

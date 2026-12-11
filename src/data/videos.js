@@ -2816,6 +2816,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'ai-vs-cybersecurity-vs-data-science-2027',
+    videoId: 'bQiFiHKnhXc',
+    title: 'AI vs Cybersecurity vs Data Science (2027)',
+    type: 'long',
+    date: '2026-12-11',
+    category: 'Careers',
+    description: [
+      'AI vs Cybersecurity vs Data Science — which computer science specialisation should you choose in 2027? Real salary and job-growth numbers from the US Bureau of Labor Statistics, the honest maths test, what employers actually hire for, and a three-question decision test to pick the right one for how your brain works.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'woven-by-toyota-paid-internship-2027-japan-usa-uk',
+    videoId: 's3qTxXpeRUI',
+    title: 'Woven by Toyota Paid Internship 2027: Japan, USA, UK',
+    type: 'long',
+    date: '2026-12-11',
+    category: 'Careers',
+    description: [
+      'Woven by Toyota is hiring paid interns for 2027 — in Tokyo, Palo Alto and London. This video breaks down who can actually apply (Bachelor\'s students: Japan only), what it pays (USA $30–55 an hour; Japan and the UK publish no figure), the visa conditions, the real deadlines overseas applicants face (1 Feb and 5 Apr 2027 — not 21 May), and how to apply before the roles close.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

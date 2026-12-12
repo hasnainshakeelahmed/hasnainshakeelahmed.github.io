@@ -2842,6 +2842,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'you-don-t-need-a-top-gpa-to-get-hired',
+    videoId: '7jIDdsIRGEM',
+    title: 'You Don\'t Need a Top GPA to Get Hired',
+    type: 'short',
+    date: '2026-12-11',
+    category: 'General',
+    description: [
+      'The GPA myth stops too many students from even applying. Google stopped asking for GPA in 2013 — skills and real projects matter more.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

@@ -2855,6 +2855,45 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'hec-degree-attestation-online-virtual-public-dealing',
+    videoId: 'afRpmSZEztQ',
+    title: 'HEC Degree Attestation Online: Virtual Public Dealing',
+    type: 'long',
+    date: '2026-12-14',
+    category: 'Career Guidance',
+    description: [
+      'HEC degree attestation online just got easier: HEC Pakistan\'s Virtual Public Dealing (VPD) lets you ask a designated dealing officer your Degree Attestation Services questions live on Microsoft Teams — Monday to Friday, 10:00–11:00 AM — without visiting an HEC office. Join the VPD session on Microsoft Teams: Meeting ID: 499 216 555 133 242 Passcode: BL9ZK6x2 Before joining, read the degree attestation procedure: Apply online via HEC e-Services (no office visit, no hard copies): Complaints: | UAN 111-119-432 | 0334-1119432 In this video: 0:00 Attestation guidance without the trip 0:19 What Virtual Public Dealing is 0:39 Session days, time and how to join 1:04 Apply online, no hard copies 1:26 If something goes wrong 1:49 Ask first, then apply Visit our website:',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'hec-degree-attestation-online-virtual-public-dealing-2',
+    videoId: 'tYIBbv4blH8',
+    title: 'HEC Degree Attestation Online: Virtual Public Dealing',
+    type: 'long',
+    date: '2026-12-14',
+    category: 'Career Guidance',
+    description: [
+      'HEC degree attestation online just got easier: HEC Pakistan\'s Virtual Public Dealing (VPD) lets you ask a designated dealing officer your Degree Attestation Services questions live on Microsoft Teams — Monday to Friday, 10:00–11:00 AM — without visiting an HEC office. Join the VPD session on Microsoft Teams: Meeting ID: 499 216 555 133 242 Passcode: BL9ZK6x2 Before joining, read the degree attestation procedure: Apply online via HEC e-Services (no office visit, no hard copies): Complaints: | UAN 111-119-432 | 0334-1119432 In this video: 0:00 Attestation guidance without the trip 0:19 What Virtual Public Dealing is 0:39 Session days, time and how to join 1:04 Apply online, no hard copies 1:26 If something goes wrong 1:49 Ask first, then apply Visit our website:',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'rejected-send-this-1-email-today',
+    videoId: 'gq1Chc-EKs4',
+    title: 'Rejected? Send This 1 Email Today',
+    type: 'short',
+    date: '2026-12-13',
+    category: 'General',
+    description: [
+      'One short feedback email after a rejection can fix your next application and keep the door open.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

@@ -13,6 +13,7 @@ import Donate from './pages/public/Donate'
 import Partner from './pages/public/Partner'
 import PrivacyPolicy from './pages/public/PrivacyPolicy'
 import Guides from './pages/public/Guides'
+import MeritCalculator from './pages/public/MeritCalculator'
 import GuideDetail from './pages/public/GuideDetail'
 import Login from './pages/auth/Login'
 import Register from './pages/auth/Register'
@@ -80,6 +81,7 @@ export default function App() {
         <Route path="partner" element={<Partner />} />
         <Route path="privacy-policy" element={<PrivacyPolicy />} />
         <Route path="guides" element={<Guides />} />
+        <Route path="merit-calculator" element={<MeritCalculator />} />
         <Route path="guides/:slug" element={<GuideDetail />} />
         <Route path="verify" element={<VerifyCertificate />} />
         <Route path="verify/:token" element={<VerifyCertificate />} />

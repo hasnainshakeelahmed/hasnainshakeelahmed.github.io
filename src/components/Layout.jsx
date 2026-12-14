@@ -47,6 +47,7 @@ const NAV = [
   { to: '/jobs', label: 'Jobs' },
   { to: '/scholarships', label: 'Scholarships' },
   { to: '/education', label: 'Education' },
+  { to: '/merit-calculator', label: 'Merit Calculator' },
   { to: '/videos', label: 'Videos' },
   { to: '/services', label: 'Services' },
   { to: '/community', label: 'Community' },

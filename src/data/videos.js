@@ -2881,6 +2881,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'csc-scholarship-via-hec-2027-61-seats-both-portals',
+    videoId: 'W5mYfccG8ek',
+    title: 'CSC Scholarship via HEC 2027: 61 Seats, Both Portals',
+    type: 'long',
+    date: '2026-12-16',
+    category: 'Scholarships',
+    description: [
+      'CSC Scholarship via HEC 2027: 61 seats for Pakistani students (25 Bachelor\'s, 21 Master\'s, 15 PhD), deadline 5 January 2027 at 4:00 PM PKT. Honest warning first: USAT/HAT registration closed 22 November 2026, so you need a valid score of 50+ already, or the 13 December test.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'this-free-app-solves-maths-step-by-step',
+    videoId: 'ScS3cRwJGH8',
+    title: 'This Free App Solves Maths Step by Step',
+    type: 'short',
+    date: '2026-12-15',
+    category: 'General',
+    description: [
+      'GeoGebra\'s free Math Solver explains homework step by step, with calculators for graphs, geometry, 3D and statistics.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

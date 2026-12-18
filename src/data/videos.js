@@ -2907,6 +2907,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'stipendium-hungaricum-2027-pakistan-guide-400-seats',
+    videoId: 'IFrhSl5b_P8',
+    title: 'Stipendium Hungaricum 2027: Pakistan Guide, 400 Seats',
+    type: 'long',
+    date: '2026-12-18',
+    category: 'General',
+    description: [
+      'Stipendium Hungaricum 2027 for Pakistani students: up to 400 seats a year, tuition fully exempt, deadline 15 January 2027. Episode 1 of our complete series — who can apply, what it really covers, the USAT/HAT 50% gate, and why you must apply on BOTH the Tempus and HEC portals.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'cern-pays-students-94-francs-a-day',
+    videoId: 'oJv-0bsfoFQ',
+    title: 'CERN Pays Students 94 Francs a Day',
+    type: 'short',
+    date: '2026-12-17',
+    category: 'Study Skills',
+    description: [
+      'CERN\'s 2027 Summer Student Programme pays 94 CHF a day — applications close 21 January 2027.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

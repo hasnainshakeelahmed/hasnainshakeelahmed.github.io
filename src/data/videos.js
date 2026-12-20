@@ -2933,6 +2933,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'hec-semester-exchange-2027-160-seats-full-guide',
+    videoId: 'nUHZKqN00ek',
+    title: 'HEC Semester Exchange 2027: 160 Seats, Full Guide',
+    type: 'long',
+    date: '2026-12-20',
+    category: 'General',
+    description: [
+      'HEC semester exchange 2027 complete guide: 160 funded seats, one semester abroad, stipend up to $700 a month, and the official clarifications from HEC Project Director Jehanzeb Khan. Who can apply, what HEC pays, documents, how to apply, and the 31 December 2026 deadline, all in one video.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'one-cv-bullet-rewrite-that-shows-proof',
+    videoId: 'ZTLXauI_XOE',
+    title: 'One CV Bullet Rewrite That Shows Proof',
+    type: 'short',
+    date: '2026-12-19',
+    category: 'Career Guidance',
+    description: [
+      'Turn vague CV duties into clear proof with action, number, result and time.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

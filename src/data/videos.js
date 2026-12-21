@@ -2959,6 +2959,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'how-to-apply-stipendium-hungaricum-2027-both-portals',
+    videoId: '1YNzTwU2GlY',
+    title: 'How to Apply Stipendium Hungaricum 2027: Both Portals',
+    type: 'long',
+    date: '2026-12-21',
+    category: 'General',
+    description: [
+      'How to apply for Stipendium Hungaricum 2027 from Pakistan — both portals, step by step: Tempus first, then HEC. Missing either application means your file is not considered, so this walkthrough shows the exact order, the official document list, and the final submission check before the 15 January 2027 deadline.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

@@ -2972,6 +2972,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: '3-things-to-bring-to-office-hours',
+    videoId: 'LUoj6vcnA5g',
+    title: '3 Things to Bring to Office Hours',
+    type: 'short',
+    date: '2026-12-21',
+    category: 'General',
+    description: [
+      'Bring these three things to office hours and turn one short meeting into guidance, research chances and stronger recommendation letters.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

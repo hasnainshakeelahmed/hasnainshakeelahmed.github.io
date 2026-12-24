@@ -2985,6 +2985,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'elements-of-ai-free-course-zero-coding',
+    videoId: 'Fxzm2xv4gDY',
+    title: 'Elements of AI: Free Course, Zero Coding',
+    type: 'short',
+    date: '2026-12-23',
+    category: 'General',
+    description: [
+      'Elements of AI is a free course from the University of Helsinki and MinnaLearn. Part one needs no maths or programming, so start it at your own pace today.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'usat-hat-for-stipendium-hungaricum-2027-50-rule',
+    videoId: 'Gxb1cm0Fu60',
+    title: 'USAT & HAT for Stipendium Hungaricum 2027: 50% Rule',
+    type: 'long',
+    date: '2026-12-23',
+    category: 'General',
+    description: [
+      'USAT and HAT for Stipendium Hungaricum 2027, explained honestly: which test fits your level, the exact paper pattern for both, how long your score stays valid, and why no official safe score or aggregate formula exists. Below fifty percent, HEC does not consider your application at all.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

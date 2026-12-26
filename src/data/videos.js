@@ -3011,6 +3011,32 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'fix-your-email-subject-in-5-seconds',
+    videoId: 'NQSTXnsQai8',
+    title: 'Fix Your Email Subject in 5 Seconds',
+    type: 'short',
+    date: '2026-12-25',
+    category: 'General',
+    description: [
+      'Use course code, exact request and real deadline so professors can reply fast.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
+  {
+    slug: 'stipendium-hungaricum-documents-2027-full-checklist',
+    videoId: 'yPuXss6lgRU',
+    title: 'Stipendium Hungaricum Documents 2027: Full Checklist',
+    type: 'long',
+    date: '2026-12-25',
+    category: 'General',
+    description: [
+      'Stipendium Hungaricum documents 2027, the full checklist for Pakistan applicants: the seven core items to upload, what you do not need yet, the real motivation letter rules, and the missing document declaration. No CV and no police certificate are asked for at application stage, and there is no universal four thousand character motivation rule in the official call.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

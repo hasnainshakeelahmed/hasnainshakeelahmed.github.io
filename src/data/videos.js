@@ -3037,6 +3037,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: '61-funded-seats-to-study-in-china-apply-by-5-january',
+    videoId: 'aSYKvCtNldg',
+    title: '61 Funded Seats to Study in China, Apply by 5 January',
+    type: 'short',
+    date: '2026-12-27',
+    category: 'Study Skills',
+    description: [
+      'China is offering 61 funded seats for Pakistani students through HEC, covering tuition, housing, stipend and medical insurance. Apply on both portals before 5 January 2027 at 4 pm, and make sure your status says submitted.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

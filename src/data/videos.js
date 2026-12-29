@@ -3050,6 +3050,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'nsct-2027-mandatory-test-full-prep-plan-for-7th-8th-semester',
+    videoId: 'FGZpT4Bh0OE',
+    title: 'NSCT 2027 Mandatory Test: Full Prep Plan for 7th & 8th Semester Computing Students',
+    type: 'long',
+    date: '2026-12-28',
+    category: 'Study Skills',
+    description: [
+      'The National Skill Competency Test (NSCT) 2027 is now mandatory for every 7th and 8th semester BS computing student in Pakistan — and the main sitting is in January. In this video we break down the official HEC framework: the 2 hour 30 minute format, Part A MCQs (75% Computing Core + 25% Domain Core, no negative marking, no calculators), the 10 core courses, and Part B — 30 minutes of AI prompt-writing with no internet, marked out of 100.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

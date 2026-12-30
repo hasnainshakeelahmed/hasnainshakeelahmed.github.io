@@ -3063,6 +3063,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'your-first-freelance-client-is-in-your-phone',
+    videoId: 'Q13UjlfXW4A',
+    title: 'Your First Freelance Client Is in Your Phone',
+    type: 'short',
+    date: '2026-12-29',
+    category: 'General',
+    description: [
+      'Warm introductions can beat cold proposals when you are hunting for your first freelance client. Try twenty messages this week.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

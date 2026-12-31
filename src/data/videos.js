@@ -3076,6 +3076,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'stipendium-hungaricum-universities-2027-pick-your-2',
+    videoId: '9bs8YS3Haig',
+    title: 'Stipendium Hungaricum Universities 2027: Pick Your 2',
+    type: 'long',
+    date: '2026-12-30',
+    category: 'General',
+    description: [
+      'Stipendium Hungaricum universities 2027: how to choose your two programmes, rank them by preference, and check ELTE, BME, Debrecen and Szeged before you submit. Merit is determined on your first choice programme, and the order cannot change after the deadline.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

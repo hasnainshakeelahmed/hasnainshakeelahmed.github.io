@@ -3089,6 +3089,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: '4-files-every-scholarship-application-needs',
+    videoId: 'bdOStSr1PIg',
+    title: '4 Files Every Scholarship Application Needs',
+    type: 'short',
+    date: '2026-12-31',
+    category: 'Scholarships',
+    description: [
+      'Build your scholarship documents folder before January deadlines arrive.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)

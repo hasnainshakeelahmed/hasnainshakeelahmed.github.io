@@ -3102,6 +3102,19 @@ export const VIDEOS = [
     takeaways: [],
     guide: null,
   },
+  {
+    slug: 'stipendium-hungaricum-2027-7-mistakes-that-reject-you',
+    videoId: 'MPE-XQuYPVI',
+    title: 'Stipendium Hungaricum 2027: 7 Mistakes That Reject You',
+    type: 'long',
+    date: '2027-01-01',
+    category: 'General',
+    description: [
+      'Stipendium Hungaricum 2027 rejection mistakes: seven small errors can end your application before Hungary reads your file. This episode checks both portals, study mode, contact details, documents, the USAT and HAT score rule, and the new deadline HEC now states for Pakistani applicants.',
+    ],
+    takeaways: [],
+    guide: null,
+  },
 ]
 
 export const videoBySlug = (slug) => VIDEOS.find((v) => v.slug === slug)
